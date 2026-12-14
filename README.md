@@ -46,4 +46,4 @@ If you use this code, please cite the article and the archived code:
 
 ## License
 
-MIT; see `LICENSE`.
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) (public-domain dedication); see `LICENSE`.
