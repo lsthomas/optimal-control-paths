@@ -1,0 +1,12 @@
+{
+  "title": "Code for \"Dynamical paths in high-dimensional landscapes via optimal control theory\"",
+  "upload_type": "software",
+  "description": "Python code reproducing all figures of the article \"Dynamical paths in high-dimensional landscapes via optimal control theory\" (main text and Supplemental Material): finite-N forward-backward optimal-control solver for the spherical p=2 model at zero temperature, reduced boundary-value problem, fixed-endpoint solution by quadrature, and disorder averages for the crossover at T = r N^(2/3). All data are generated from fixed random seeds.",
+  "creators": [
+    {"name": "Louis-Sarrola, Thomas", "affiliation": "Université Paris-Saclay, CNRS, LPTMS"},
+    {"name": "Ros, Valentina", "affiliation": "Université Paris-Saclay, CNRS, LPTMS"},
+    {"name": "Urbani, Pierfrancesco", "affiliation": "Université Paris-Saclay, CNRS, CEA, Institut de physique théorique"}
+  ],
+  "license": "MIT",
+  "keywords": ["optimal control", "large deviations", "instantons", "spherical spin glass", "random landscapes"]
+}
