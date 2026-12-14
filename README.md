@@ -1,5 +1,7 @@
 # Dynamical paths in high-dimensional landscapes via optimal control theory — code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25192781.svg)](https://doi.org/10.5281/zenodo.25192781)
+
 Code to reproduce all figures of
 
 > T. Louis-Sarrola, V. Ros, and P. Urbani, *Dynamical paths in high-dimensional landscapes via optimal control theory*.
@@ -35,6 +37,12 @@ jupyter notebook figures.ipynb   # run all cells
 ```
 
 Running the whole notebook takes about 3 minutes on a laptop (Apple M-series, the versions in `requirements.txt`). With these versions, it reproduces the figures of the paper exactly.
+
+## How to cite
+
+If you use this code, please cite the article and the archived code:
+
+> T. Louis-Sarrola, V. Ros, and P. Urbani, Code for "Dynamical paths in high-dimensional landscapes via optimal control theory", Zenodo (2026), version v1.0.0, [doi:10.5281/zenodo.25192781](https://doi.org/10.5281/zenodo.25192781).
 
 ## License
 
